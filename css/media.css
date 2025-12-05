@@ -1,0 +1,37 @@
+@media  screen and (max-width: 992px) {
+    body{
+        overflow-x: hidden;
+    }
+}
+@media  screen and (max-width: 600px) { 
+    #navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+}
+nav ul {
+    display: flex;
+   justify-content: center;
+   align-items: center;
+   padding-left: 30px;
+
+}
+nav ul li a {
+    padding: 15px 20px;
+    font-weight: 300;
+}
+#about {
+    background: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5rem 0; 
+    flex-direction: column; 
+}
+#about .about-content {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+}
